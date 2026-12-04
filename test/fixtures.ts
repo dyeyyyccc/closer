@@ -2,7 +2,7 @@ import type { Issue, Pull } from "../src/types.ts";
 
 export function pull(over: Partial<Pull> = {}): Pull {
   return {
-    url: "https://github.com/JohnCarl-30/closer-demo/pull/1",
+    url: "https://github.com/dyeyyyccc/closer-demo/pull/1",
     number: 1,
     title: "Fix auth callback 500",
     body: "Ship the retry.",

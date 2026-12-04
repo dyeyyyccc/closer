@@ -4,8 +4,8 @@ import { parsePullUrl } from "../src/github-url.ts";
 
 test("parsePullUrl reads owner repo number", () => {
   assert.deepEqual(
-    parsePullUrl("https://github.com/JohnCarl-30/closer-demo/pull/1"),
-    { owner: "JohnCarl-30", repo: "closer-demo", number: "1" },
+    parsePullUrl("https://github.com/dyeyyyccc/closer-demo/pull/1"),
+    { owner: "dyeyyyccc", repo: "closer-demo", number: "1" },
   );
 });
 

@@ -1,8 +1,8 @@
 # Closer
 
-[![check](https://github.com/JohnCarl-30/closer/actions/workflows/check.yml/badge.svg)](https://github.com/JohnCarl-30/closer/actions/workflows/check.yml)
+[![check](https://github.com/dyeyyyccc/closer/actions/workflows/check.yml/badge.svg)](https://github.com/dyeyyyccc/closer/actions/workflows/check.yml)
 
-**A hackathon project** — built in days, verified anyway. Every claim the agent makes is checked by re-reading the systems it wrote to, and every claim this README makes is checked by [CI](https://github.com/JohnCarl-30/closer/actions).
+**A hackathon project** — built in days, verified anyway. Every claim the agent makes is checked by re-reading the systems it wrote to, and every claim this README makes is checked by [CI](https://github.com/dyeyyyccc/closer/actions).
 
 A post-ship agent. Paste a merged GitHub PR. It finds the Linear issue, marks it Done with the PR link, emails whoever asked, then reads both apps again. A 200 from Gmail is not enough. The message has to show up in sent mail.
 

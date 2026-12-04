@@ -1,8 +1,8 @@
 import type { SeedIssue, SeedPull } from "./mock";
 
-export const DEMO_PR_URL = "https://github.com/JohnCarl-30/closer-demo/pull/1";
+export const DEMO_PR_URL = "https://github.com/dyeyyyccc/closer-demo/pull/1";
 export const DEMO_AMBIGUOUS_PR_URL =
-  "https://github.com/JohnCarl-30/closer-demo/pull/3";
+  "https://github.com/dyeyyyccc/closer-demo/pull/3";
 
 export const DEMO_PULL: SeedPull = {
   url: DEMO_PR_URL,

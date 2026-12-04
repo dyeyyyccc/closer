@@ -131,7 +131,7 @@ async function main() {
   const token = vars.GITHUB_TOKEN;
   if (token) {
     const res = await fetch(
-      "https://api.github.com/repos/JohnCarl-30/closer-demo/pulls/1",
+      "https://api.github.com/repos/dyeyyyccc/closer-demo/pulls/1",
       {
         method: "PATCH",
         headers: {
